@@ -3,7 +3,12 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://example.org/</loc>
-    <lastmod>2026-02-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-05-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="http://example.org/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="de-DE"
@@ -13,11 +18,6 @@
                 rel="alternate"
                 hreflang="pt-PT"
                 href="http://example.org/pt/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/"
                 />
   </url><url>
     <loc>http://example.org/events/</loc>
@@ -29,13 +29,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="de-DE"
-                href="http://example.org/de/events/"
+                hreflang="en-US"
+                href="http://example.org/events/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/"
+                hreflang="de-DE"
+                href="http://example.org/de/events/"
                 />
   </url><url>
     <loc>http://example.org/events/2026-forum-mittelrhein-koblenz/</loc>
@@ -83,13 +83,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/"
+                hreflang="en-US"
+                href="http://example.org/series/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/"
                 />
   </url><url>
     <loc>http://example.org/series/fluffers/</loc>
@@ -137,13 +137,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2025-aves-em-canha-montijo/"
+                hreflang="en-US"
+                href="http://example.org/events/2025-aves-em-canha-montijo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2025-aves-em-canha-montijo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2025-aves-em-canha-montijo/"
                 />
   </url><url>
     <loc>http://example.org/events/2024-aves-em-canha/</loc>
@@ -443,13 +443,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2003-pintura-ao-vivo-quadrante-magico/"
+                hreflang="en-US"
+                href="http://example.org/events/2003-pintura-ao-vivo-quadrante-magico/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2003-pintura-ao-vivo-quadrante-magico/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2003-pintura-ao-vivo-quadrante-magico/"
                 />
   </url><url>
     <loc>http://example.org/events/2003-nos-quatro/</loc>
@@ -612,6 +612,11 @@
     <loc>http://example.org/about/</loc>
     <xhtml:link
                 rel="alternate"
+                hreflang="en-US"
+                href="http://example.org/about/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="pt-PT"
                 href="http://example.org/pt/about/"
                 />
@@ -619,11 +624,6 @@
                 rel="alternate"
                 hreflang="de-DE"
                 href="http://example.org/de/about/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/about/"
                 />
   </url><url>
     <loc>http://example.org/artworks/004-andorinha-dos-beirais-2/</loc>
@@ -1671,13 +1671,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/impressum/"
+                hreflang="en-US"
+                href="http://example.org/impressum/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/impressum/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/impressum/"
                 />
   </url><url>
     <loc>http://example.org/artworks/060-kehrig/</loc>

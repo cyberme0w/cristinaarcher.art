@@ -1,166 +1,171 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Cristina Archer</title>
-    <link>http://example.org/pt/series/fluffers/</link>
-    <description>Recent content on Cristina Archer</description>
-    <generator>Hugo</generator>
-    <language>pt-PT</language>
-    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://example.org/pt/series/fluffers/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/058-nina/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/058-nina/</guid>
-      <description>&lt;p&gt;Gato de pêlo curto europeu.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/059-guaxini/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/059-guaxini/</guid>
-      <description>&lt;p&gt;Retrato de um guaxinim em cores suaves e discretas.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/061-lobo/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/061-lobo/</guid>
-      <description>&lt;p&gt;O lobo pára, capturado num momento de silêncio.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/062-cachorro/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/062-cachorro/</guid>
-      <description>&lt;p&gt;Um remoinho de caracóis brancos e olhos curiosos.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/063-ovelha/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/063-ovelha/</guid>
-      <description>&lt;p&gt;Um tufo de lã e um olhar encantado.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/066-galo/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/066-galo/</guid>
-      <description>&lt;p&gt;Ao nascer do dia, o canto do galo rompe o silêncio, acordando o resto dos&#xA;residentes.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/079-pug/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/079-pug/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/080-esquilo/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/080-esquilo/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/081-rato/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/081-rato/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/082-cao-azul/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/082-cao-azul/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/091-chimpanze/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/091-chimpanze/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/092-vaca/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/092-vaca/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/093-cao-preto-e-branco/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/093-cao-preto-e-branco/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/094-burro/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/094-burro/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/095-galinha/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/095-galinha/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/096-cao-laranja/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/096-cao-laranja/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/097-porco/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/097-porco/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/101-coelho/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/101-coelho/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/102-coelho-2/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/102-coelho-2/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/111-lupita/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/111-lupita/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/112-kinder/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/112-kinder/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title></title>
-      <link>http://example.org/pt/artworks/113-ziege/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://example.org/pt/artworks/113-ziege/</guid>
-      <description></description>
-    </item>
-  </channel>
+	<channel>
+		<title>Cristina Archer</title>
+		<link>http://example.org/pt/series/fluffers/</link>
+		<description>Recent content on Cristina Archer</description>
+		<generator>Hugo</generator>
+		<language>pt-PT</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://example.org/pt/series/fluffers/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/058-nina/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/058-nina/</guid>
+				<description>&lt;p&gt;Gato de pêlo curto europeu.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/059-guaxini/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/059-guaxini/</guid>
+				<description>&lt;p&gt;Retrato de um guaxinim em cores suaves e discretas.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/061-lobo/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/061-lobo/</guid>
+				<description>&lt;p&gt;O lobo pára, capturado num momento de silêncio.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/062-cachorro/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/062-cachorro/</guid>
+				<description>&lt;p&gt;Um remoinho de caracóis brancos e olhos curiosos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/063-ovelha/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/063-ovelha/</guid>
+				<description>&lt;p&gt;Um tufo de lã e um olhar encantado.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/066-galo/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/066-galo/</guid>
+				<description>&lt;p&gt;Ao nascer do dia, o canto do galo rompe o silêncio, acordando o resto dos&#xA;residentes.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/079-pug/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/079-pug/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/080-esquilo/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/080-esquilo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/081-rato/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/081-rato/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/082-cao-azul/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/082-cao-azul/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/091-chimpanze/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/091-chimpanze/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/092-vaca/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/092-vaca/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/093-cao-preto-e-branco/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/093-cao-preto-e-branco/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/094-burro/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/094-burro/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/095-galinha/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/095-galinha/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/096-cao-laranja/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/096-cao-laranja/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/097-porco/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/097-porco/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/101-coelho/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/101-coelho/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/102-coelho-2/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/102-coelho-2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/111-lupita/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/111-lupita/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/112-kinder/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/112-kinder/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://example.org/pt/artworks/113-ziege/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://example.org/pt/artworks/113-ziege/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

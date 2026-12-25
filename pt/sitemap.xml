@@ -11,13 +11,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2026-forum-mittelrhein-koblenz/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2026-forum-mittelrhein-koblenz/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2026-forum-mittelrhein-koblenz/"
+                hreflang="en-US"
+                href="http://example.org/events/2026-forum-mittelrhein-koblenz/"
                 />
   </url><url>
     <loc>http://example.org/pt/</loc>
@@ -42,6 +42,11 @@
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="en-US"
                 href="http://example.org/events/"
                 />
@@ -49,11 +54,6 @@
                 rel="alternate"
                 hreflang="de-DE"
                 href="http://example.org/de/events/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/blue/</loc>
@@ -65,13 +65,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/blue/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/blue/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/blue/"
+                hreflang="en-US"
+                href="http://example.org/series/blue/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/</loc>
@@ -101,13 +101,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/fluffers/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/fluffers/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/fluffers/"
+                hreflang="en-US"
+                href="http://example.org/series/fluffers/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2025-kirche-trifft-kunst-und-musik/</loc>
@@ -119,13 +119,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2025-kirche-trifft-kunst-und-musik/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2025-kirche-trifft-kunst-und-musik/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2025-kirche-trifft-kunst-und-musik/"
+                hreflang="en-US"
+                href="http://example.org/events/2025-kirche-trifft-kunst-und-musik/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2025-aves-em-canha-montijo/</loc>
@@ -155,13 +155,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2024-aves-em-canha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2024-aves-em-canha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2024-aves-em-canha/"
+                hreflang="en-US"
+                href="http://example.org/events/2024-aves-em-canha/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/birds/</loc>
@@ -173,13 +173,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/birds/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/birds/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/birds/"
+                hreflang="en-US"
+                href="http://example.org/series/birds/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/churches/</loc>
@@ -191,13 +191,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/churches/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/churches/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/churches/"
+                hreflang="en-US"
+                href="http://example.org/series/churches/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/cityscapes/</loc>
@@ -209,13 +209,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/cityscapes/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/cityscapes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/cityscapes/"
+                hreflang="en-US"
+                href="http://example.org/series/cityscapes/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/insects/</loc>
@@ -227,13 +227,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/insects/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/insects/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/insects/"
+                hreflang="en-US"
+                href="http://example.org/series/insects/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/landscapes/</loc>
@@ -245,13 +245,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/landscapes/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/landscapes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/landscapes/"
+                hreflang="en-US"
+                href="http://example.org/series/landscapes/"
                 />
   </url><url>
     <loc>http://example.org/pt/series/rocks/</loc>
@@ -263,13 +263,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/series/rocks/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/series/rocks/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/series/rocks/"
+                hreflang="en-US"
+                href="http://example.org/series/rocks/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2014-expo-guls/</loc>
@@ -281,13 +281,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2014-expo-guls/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2014-expo-guls/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2014-expo-guls/"
+                hreflang="en-US"
+                href="http://example.org/events/2014-expo-guls/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2011-exposicao-no-barreiro/</loc>
@@ -299,13 +299,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2011-exposicao-no-barreiro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2011-exposicao-no-barreiro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2011-exposicao-no-barreiro/"
+                hreflang="en-US"
+                href="http://example.org/events/2011-exposicao-no-barreiro/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2011-trilhos-de-cor/</loc>
@@ -317,13 +317,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2011-trilhos-de-cor/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2011-trilhos-de-cor/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2011-trilhos-de-cor/"
+                hreflang="en-US"
+                href="http://example.org/events/2011-trilhos-de-cor/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2010-canha-dartes/</loc>
@@ -335,13 +335,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2010-canha-dartes/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2010-canha-dartes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2010-canha-dartes/"
+                hreflang="en-US"
+                href="http://example.org/events/2010-canha-dartes/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2005-expo-internacional-vendas-novas/</loc>
@@ -353,17 +353,22 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2005-expo-internacional-vendas-novas/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2005-expo-internacional-vendas-novas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2005-expo-internacional-vendas-novas/"
+                hreflang="en-US"
+                href="http://example.org/events/2005-expo-internacional-vendas-novas/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2003-antigas-casas-da-tocan/</loc>
     <lastmod>2003-09-05T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2003-antigas-casas-da-tocan/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="de-DE"
@@ -373,11 +378,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="http://example.org/events/2003-antigas-casas-da-tocan/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2003-antigas-casas-da-tocan/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2003-alcarte/</loc>
@@ -389,13 +389,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2003-alcarte/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2003-alcarte/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2003-alcarte/"
+                hreflang="en-US"
+                href="http://example.org/events/2003-alcarte/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2003-casa-do-alentejo/</loc>
@@ -407,13 +407,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2003-casa-do-alentejo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2003-casa-do-alentejo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2003-casa-do-alentejo/"
+                hreflang="en-US"
+                href="http://example.org/events/2003-casa-do-alentejo/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2003-nos-quatro/</loc>
@@ -425,13 +425,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2003-nos-quatro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2003-nos-quatro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2003-nos-quatro/"
+                hreflang="en-US"
+                href="http://example.org/events/2003-nos-quatro/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2003-samarte/</loc>
@@ -443,13 +443,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2003-samarte/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2003-samarte/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2003-samarte/"
+                hreflang="en-US"
+                href="http://example.org/events/2003-samarte/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2003-pintura-ao-vivo-quadrante-magico/</loc>
@@ -479,13 +479,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2002-alcarte/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2002-alcarte/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2002-alcarte/"
+                hreflang="en-US"
+                href="http://example.org/events/2002-alcarte/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2002-forum-alcochete/</loc>
@@ -497,13 +497,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2002-forum-alcochete/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2002-forum-alcochete/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2002-forum-alcochete/"
+                hreflang="en-US"
+                href="http://example.org/events/2002-forum-alcochete/"
                 />
   </url><url>
     <loc>http://example.org/pt/events/2002-samarte/</loc>
@@ -515,13 +515,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/events/2002-samarte/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/events/2002-samarte/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/events/2002-samarte/"
+                hreflang="en-US"
+                href="http://example.org/events/2002-samarte/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/001-rouxinol/</loc>
@@ -532,13 +532,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/001-rouxinol/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/001-rouxinol/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/001-rouxinol/"
+                hreflang="en-US"
+                href="http://example.org/artworks/001-rouxinol/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/002-bico-de-lacre/</loc>
@@ -549,13 +549,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/002-bico-de-lacre/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/002-bico-de-lacre/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/002-bico-de-lacre/"
+                hreflang="en-US"
+                href="http://example.org/artworks/002-bico-de-lacre/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/004-andorinha-dos-beirais-2/</loc>
@@ -566,13 +566,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/004-andorinha-dos-beirais-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/004-andorinha-dos-beirais-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/004-andorinha-dos-beirais-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/004-andorinha-dos-beirais-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/005-garca-cinzenta/</loc>
@@ -583,13 +583,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/005-garca-cinzenta/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/005-garca-cinzenta/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/005-garca-cinzenta/"
+                hreflang="en-US"
+                href="http://example.org/artworks/005-garca-cinzenta/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/006-pardal/</loc>
@@ -600,13 +600,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/006-pardal/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/006-pardal/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/006-pardal/"
+                hreflang="en-US"
+                href="http://example.org/artworks/006-pardal/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/007-tordo/</loc>
@@ -617,13 +617,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/007-tordo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/007-tordo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/007-tordo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/007-tordo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/008-melro/</loc>
@@ -634,13 +634,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/008-melro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/008-melro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/008-melro/"
+                hreflang="en-US"
+                href="http://example.org/artworks/008-melro/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/009-papa-figos/</loc>
@@ -651,13 +651,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/009-papa-figos/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/009-papa-figos/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/009-papa-figos/"
+                hreflang="en-US"
+                href="http://example.org/artworks/009-papa-figos/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/010-charneco/</loc>
@@ -668,13 +668,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/010-charneco/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/010-charneco/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/010-charneco/"
+                hreflang="en-US"
+                href="http://example.org/artworks/010-charneco/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/011-rola-turca/</loc>
@@ -685,13 +685,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/011-rola-turca/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/011-rola-turca/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/011-rola-turca/"
+                hreflang="en-US"
+                href="http://example.org/artworks/011-rola-turca/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/012-vespa/</loc>
@@ -702,13 +702,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/012-vespa/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/012-vespa/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/012-vespa/"
+                hreflang="en-US"
+                href="http://example.org/artworks/012-vespa/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/013-escaravelho/</loc>
@@ -719,13 +719,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/013-escaravelho/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/013-escaravelho/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/013-escaravelho/"
+                hreflang="en-US"
+                href="http://example.org/artworks/013-escaravelho/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/014-borboleta/</loc>
@@ -736,13 +736,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/014-borboleta/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/014-borboleta/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/014-borboleta/"
+                hreflang="en-US"
+                href="http://example.org/artworks/014-borboleta/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/015-bufo-real/</loc>
@@ -753,13 +753,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/015-bufo-real/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/015-bufo-real/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/015-bufo-real/"
+                hreflang="en-US"
+                href="http://example.org/artworks/015-bufo-real/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/016-garca-real-cinzenta/</loc>
@@ -770,13 +770,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/016-garca-real-cinzenta/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/016-garca-real-cinzenta/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/016-garca-real-cinzenta/"
+                hreflang="en-US"
+                href="http://example.org/artworks/016-garca-real-cinzenta/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/017-casas-tortas/</loc>
@@ -787,13 +787,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/017-casas-tortas/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/017-casas-tortas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/017-casas-tortas/"
+                hreflang="en-US"
+                href="http://example.org/artworks/017-casas-tortas/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/018-telhados/</loc>
@@ -804,13 +804,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/018-telhados/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/018-telhados/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/018-telhados/"
+                hreflang="en-US"
+                href="http://example.org/artworks/018-telhados/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/019-missa-de-domingo/</loc>
@@ -821,13 +821,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/019-missa-de-domingo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/019-missa-de-domingo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/019-missa-de-domingo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/019-missa-de-domingo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/020-pescadores/</loc>
@@ -838,13 +838,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/020-pescadores/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/020-pescadores/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/020-pescadores/"
+                hreflang="en-US"
+                href="http://example.org/artworks/020-pescadores/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/021-campo/</loc>
@@ -855,13 +855,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/021-campo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/021-campo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/021-campo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/021-campo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/022-campo-ventoso/</loc>
@@ -872,13 +872,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/022-campo-ventoso/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/022-campo-ventoso/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/022-campo-ventoso/"
+                hreflang="en-US"
+                href="http://example.org/artworks/022-campo-ventoso/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/023-flores-na-floresta/</loc>
@@ -889,13 +889,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/023-flores-na-floresta/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/023-flores-na-floresta/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/023-flores-na-floresta/"
+                hreflang="en-US"
+                href="http://example.org/artworks/023-flores-na-floresta/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/024-pedra-beijaflor/</loc>
@@ -906,13 +906,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/024-pedra-beijaflor/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/024-pedra-beijaflor/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/024-pedra-beijaflor/"
+                hreflang="en-US"
+                href="http://example.org/artworks/024-pedra-beijaflor/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/025-pedra-borboleta-em-dente-de-leao/</loc>
@@ -923,13 +923,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/025-pedra-borboleta-em-dente-de-leao/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/025-pedra-borboleta-em-dente-de-leao/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/025-pedra-borboleta-em-dente-de-leao/"
+                hreflang="en-US"
+                href="http://example.org/artworks/025-pedra-borboleta-em-dente-de-leao/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/026-pedra-miradouro/</loc>
@@ -940,13 +940,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/026-pedra-miradouro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/026-pedra-miradouro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/026-pedra-miradouro/"
+                hreflang="en-US"
+                href="http://example.org/artworks/026-pedra-miradouro/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/027-casa-de-pedra/</loc>
@@ -957,13 +957,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/027-casa-de-pedra/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/027-casa-de-pedra/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/027-casa-de-pedra/"
+                hreflang="en-US"
+                href="http://example.org/artworks/027-casa-de-pedra/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/028-oculo-para-o-mar/</loc>
@@ -974,13 +974,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/028-oculo-para-o-mar/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/028-oculo-para-o-mar/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/028-oculo-para-o-mar/"
+                hreflang="en-US"
+                href="http://example.org/artworks/028-oculo-para-o-mar/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/029-cavalo/</loc>
@@ -991,13 +991,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/029-cavalo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/029-cavalo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/029-cavalo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/029-cavalo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/030-barco-por-do-sol/</loc>
@@ -1008,13 +1008,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/030-barco-por-do-sol/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/030-barco-por-do-sol/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/030-barco-por-do-sol/"
+                hreflang="en-US"
+                href="http://example.org/artworks/030-barco-por-do-sol/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/031-borboleta-2/</loc>
@@ -1025,13 +1025,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/031-borboleta-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/031-borboleta-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/031-borboleta-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/031-borboleta-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/032-abelha/</loc>
@@ -1042,13 +1042,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/032-abelha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/032-abelha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/032-abelha/"
+                hreflang="en-US"
+                href="http://example.org/artworks/032-abelha/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/033-abelha-2/</loc>
@@ -1059,13 +1059,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/033-abelha-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/033-abelha-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/033-abelha-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/033-abelha-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/034-eletrico-1/</loc>
@@ -1076,13 +1076,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/034-eletrico-1/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/034-eletrico-1/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/034-eletrico-1/"
+                hreflang="en-US"
+                href="http://example.org/artworks/034-eletrico-1/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/035-bicicleta-com-vista-para-o-mar/</loc>
@@ -1093,13 +1093,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/035-bicicleta-com-vista-para-o-mar/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/035-bicicleta-com-vista-para-o-mar/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/035-bicicleta-com-vista-para-o-mar/"
+                hreflang="en-US"
+                href="http://example.org/artworks/035-bicicleta-com-vista-para-o-mar/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/036-ondas-perante-o-por-do-sol/</loc>
@@ -1110,13 +1110,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/036-ondas-perante-o-por-do-sol/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/036-ondas-perante-o-por-do-sol/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/036-ondas-perante-o-por-do-sol/"
+                hreflang="en-US"
+                href="http://example.org/artworks/036-ondas-perante-o-por-do-sol/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/037-escaravelho-2/</loc>
@@ -1127,13 +1127,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/037-escaravelho-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/037-escaravelho-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/037-escaravelho-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/037-escaravelho-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/038-igreja-escatelar/</loc>
@@ -1144,13 +1144,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/038-igreja-escatelar/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/038-igreja-escatelar/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/038-igreja-escatelar/"
+                hreflang="en-US"
+                href="http://example.org/artworks/038-igreja-escatelar/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/039-igreja-canha/</loc>
@@ -1161,13 +1161,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/039-igreja-canha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/039-igreja-canha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/039-igreja-canha/"
+                hreflang="en-US"
+                href="http://example.org/artworks/039-igreja-canha/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/040-igreja-sto-antonio-taipadas/</loc>
@@ -1178,13 +1178,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/040-igreja-sto-antonio-taipadas/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/040-igreja-sto-antonio-taipadas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/040-igreja-sto-antonio-taipadas/"
+                hreflang="en-US"
+                href="http://example.org/artworks/040-igreja-sto-antonio-taipadas/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/041-igreja-do-bairro-de-sao-gabriel/</loc>
@@ -1195,13 +1195,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/041-igreja-do-bairro-de-sao-gabriel/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/041-igreja-do-bairro-de-sao-gabriel/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/041-igreja-do-bairro-de-sao-gabriel/"
+                hreflang="en-US"
+                href="http://example.org/artworks/041-igreja-do-bairro-de-sao-gabriel/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/042-barco-luar/</loc>
@@ -1212,13 +1212,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/042-barco-luar/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/042-barco-luar/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/042-barco-luar/"
+                hreflang="en-US"
+                href="http://example.org/artworks/042-barco-luar/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/043-cavalo-branco/</loc>
@@ -1229,13 +1229,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/043-cavalo-branco/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/043-cavalo-branco/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/043-cavalo-branco/"
+                hreflang="en-US"
+                href="http://example.org/artworks/043-cavalo-branco/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/044-pedra-borboleta/</loc>
@@ -1246,13 +1246,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/044-pedra-borboleta/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/044-pedra-borboleta/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/044-pedra-borboleta/"
+                hreflang="en-US"
+                href="http://example.org/artworks/044-pedra-borboleta/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/045-caminho-rural/</loc>
@@ -1263,13 +1263,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/045-caminho-rural/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/045-caminho-rural/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/045-caminho-rural/"
+                hreflang="en-US"
+                href="http://example.org/artworks/045-caminho-rural/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/046-casas-do-monte/</loc>
@@ -1280,13 +1280,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/046-casas-do-monte/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/046-casas-do-monte/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/046-casas-do-monte/"
+                hreflang="en-US"
+                href="http://example.org/artworks/046-casas-do-monte/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/047-entrada-no-bosque/</loc>
@@ -1297,13 +1297,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/047-entrada-no-bosque/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/047-entrada-no-bosque/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/047-entrada-no-bosque/"
+                hreflang="en-US"
+                href="http://example.org/artworks/047-entrada-no-bosque/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/048-olho-de-peixe/</loc>
@@ -1314,13 +1314,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/048-olho-de-peixe/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/048-olho-de-peixe/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/048-olho-de-peixe/"
+                hreflang="en-US"
+                href="http://example.org/artworks/048-olho-de-peixe/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/049-a-nuvem/</loc>
@@ -1331,13 +1331,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/049-a-nuvem/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/049-a-nuvem/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/049-a-nuvem/"
+                hreflang="en-US"
+                href="http://example.org/artworks/049-a-nuvem/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/050-flores/</loc>
@@ -1348,13 +1348,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/050-flores/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/050-flores/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/050-flores/"
+                hreflang="en-US"
+                href="http://example.org/artworks/050-flores/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/051-casas-do-monte-2/</loc>
@@ -1365,13 +1365,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/051-casas-do-monte-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/051-casas-do-monte-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/051-casas-do-monte-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/051-casas-do-monte-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/052-salinas/</loc>
@@ -1382,13 +1382,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/052-salinas/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/052-salinas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/052-salinas/"
+                hreflang="en-US"
+                href="http://example.org/artworks/052-salinas/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/053-luar/</loc>
@@ -1399,13 +1399,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/053-luar/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/053-luar/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/053-luar/"
+                hreflang="en-US"
+                href="http://example.org/artworks/053-luar/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/054-campo-do-norte/</loc>
@@ -1416,13 +1416,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/054-campo-do-norte/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/054-campo-do-norte/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/054-campo-do-norte/"
+                hreflang="en-US"
+                href="http://example.org/artworks/054-campo-do-norte/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/055-ceifeira/</loc>
@@ -1433,13 +1433,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/055-ceifeira/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/055-ceifeira/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/055-ceifeira/"
+                hreflang="en-US"
+                href="http://example.org/artworks/055-ceifeira/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/056-a-minha-casa-em-alfama/</loc>
@@ -1450,13 +1450,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/056-a-minha-casa-em-alfama/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/056-a-minha-casa-em-alfama/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/056-a-minha-casa-em-alfama/"
+                hreflang="en-US"
+                href="http://example.org/artworks/056-a-minha-casa-em-alfama/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/057-o-regaco-de-d-ana/</loc>
@@ -1467,13 +1467,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/057-o-regaco-de-d-ana/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/057-o-regaco-de-d-ana/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/057-o-regaco-de-d-ana/"
+                hreflang="en-US"
+                href="http://example.org/artworks/057-o-regaco-de-d-ana/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/058-nina/</loc>
@@ -1484,13 +1484,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/058-nina/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/058-nina/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/058-nina/"
+                hreflang="en-US"
+                href="http://example.org/artworks/058-nina/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/059-guaxini/</loc>
@@ -1501,13 +1501,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/059-guaxini/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/059-guaxini/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/059-guaxini/"
+                hreflang="en-US"
+                href="http://example.org/artworks/059-guaxini/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/060-kehrig/</loc>
@@ -1518,13 +1518,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/060-kehrig/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/060-kehrig/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/060-kehrig/"
+                hreflang="en-US"
+                href="http://example.org/artworks/060-kehrig/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/061-lobo/</loc>
@@ -1535,13 +1535,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/061-lobo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/061-lobo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/061-lobo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/061-lobo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/062-cachorro/</loc>
@@ -1552,13 +1552,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/062-cachorro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/062-cachorro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/062-cachorro/"
+                hreflang="en-US"
+                href="http://example.org/artworks/062-cachorro/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/063-ovelha/</loc>
@@ -1569,13 +1569,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/063-ovelha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/063-ovelha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/063-ovelha/"
+                hreflang="en-US"
+                href="http://example.org/artworks/063-ovelha/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/064-paragem/</loc>
@@ -1586,13 +1586,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/064-paragem/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/064-paragem/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/064-paragem/"
+                hreflang="en-US"
+                href="http://example.org/artworks/064-paragem/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/065-toureiro/</loc>
@@ -1603,13 +1603,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/065-toureiro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/065-toureiro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/065-toureiro/"
+                hreflang="en-US"
+                href="http://example.org/artworks/065-toureiro/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/066-galo/</loc>
@@ -1620,13 +1620,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/066-galo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/066-galo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/066-galo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/066-galo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/067-penereiro/</loc>
@@ -1637,13 +1637,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/067-penereiro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/067-penereiro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/067-penereiro/"
+                hreflang="en-US"
+                href="http://example.org/artworks/067-penereiro/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/068-pato-real/</loc>
@@ -1654,13 +1654,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/068-pato-real/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/068-pato-real/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/068-pato-real/"
+                hreflang="en-US"
+                href="http://example.org/artworks/068-pato-real/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/069-cegonha-branca/</loc>
@@ -1671,13 +1671,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/069-cegonha-branca/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/069-cegonha-branca/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/069-cegonha-branca/"
+                hreflang="en-US"
+                href="http://example.org/artworks/069-cegonha-branca/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/070-perdiz/</loc>
@@ -1688,13 +1688,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/070-perdiz/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/070-perdiz/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/070-perdiz/"
+                hreflang="en-US"
+                href="http://example.org/artworks/070-perdiz/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/071-poupa/</loc>
@@ -1705,13 +1705,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/071-poupa/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/071-poupa/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/071-poupa/"
+                hreflang="en-US"
+                href="http://example.org/artworks/071-poupa/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/072-chapin-real/</loc>
@@ -1722,13 +1722,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/072-chapin-real/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/072-chapin-real/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/072-chapin-real/"
+                hreflang="en-US"
+                href="http://example.org/artworks/072-chapin-real/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/073-garca-branca/</loc>
@@ -1739,13 +1739,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/073-garca-branca/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/073-garca-branca/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/073-garca-branca/"
+                hreflang="en-US"
+                href="http://example.org/artworks/073-garca-branca/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/074-pintassilgo/</loc>
@@ -1756,13 +1756,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/074-pintassilgo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/074-pintassilgo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/074-pintassilgo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/074-pintassilgo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/075-gaio/</loc>
@@ -1773,13 +1773,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/075-gaio/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/075-gaio/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/075-gaio/"
+                hreflang="en-US"
+                href="http://example.org/artworks/075-gaio/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/076-garca-boieira/</loc>
@@ -1790,13 +1790,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/076-garca-boieira/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/076-garca-boieira/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/076-garca-boieira/"
+                hreflang="en-US"
+                href="http://example.org/artworks/076-garca-boieira/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/077-abelha/</loc>
@@ -1807,13 +1807,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/077-abelha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/077-abelha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/077-abelha/"
+                hreflang="en-US"
+                href="http://example.org/artworks/077-abelha/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/078-borboleta/</loc>
@@ -1824,13 +1824,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/078-borboleta/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/078-borboleta/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/078-borboleta/"
+                hreflang="en-US"
+                href="http://example.org/artworks/078-borboleta/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/079-pug/</loc>
@@ -1841,13 +1841,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/079-pug/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/079-pug/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/079-pug/"
+                hreflang="en-US"
+                href="http://example.org/artworks/079-pug/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/080-esquilo/</loc>
@@ -1858,13 +1858,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/080-esquilo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/080-esquilo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/080-esquilo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/080-esquilo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/081-rato/</loc>
@@ -1875,13 +1875,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/081-rato/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/081-rato/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/081-rato/"
+                hreflang="en-US"
+                href="http://example.org/artworks/081-rato/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/082-cao-azul/</loc>
@@ -1892,13 +1892,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/082-cao-azul/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/082-cao-azul/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/082-cao-azul/"
+                hreflang="en-US"
+                href="http://example.org/artworks/082-cao-azul/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/083-gato-na-rua/</loc>
@@ -1909,13 +1909,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/083-gato-na-rua/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/083-gato-na-rua/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/083-gato-na-rua/"
+                hreflang="en-US"
+                href="http://example.org/artworks/083-gato-na-rua/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/084-flores-em-pastel/</loc>
@@ -1926,13 +1926,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/084-flores-em-pastel/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/084-flores-em-pastel/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/084-flores-em-pastel/"
+                hreflang="en-US"
+                href="http://example.org/artworks/084-flores-em-pastel/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/085-limoes/</loc>
@@ -1943,13 +1943,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/085-limoes/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/085-limoes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/085-limoes/"
+                hreflang="en-US"
+                href="http://example.org/artworks/085-limoes/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/086-flores-e-abelhas/</loc>
@@ -1960,13 +1960,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/086-flores-e-abelhas/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/086-flores-e-abelhas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/086-flores-e-abelhas/"
+                hreflang="en-US"
+                href="http://example.org/artworks/086-flores-e-abelhas/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/087-flores-no-tronco/</loc>
@@ -1977,13 +1977,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/087-flores-no-tronco/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/087-flores-no-tronco/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/087-flores-no-tronco/"
+                hreflang="en-US"
+                href="http://example.org/artworks/087-flores-no-tronco/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/088-flor-roxa/</loc>
@@ -1994,13 +1994,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/088-flor-roxa/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/088-flor-roxa/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/088-flor-roxa/"
+                hreflang="en-US"
+                href="http://example.org/artworks/088-flor-roxa/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/089-flor-roxa-2/</loc>
@@ -2011,13 +2011,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/089-flor-roxa-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/089-flor-roxa-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/089-flor-roxa-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/089-flor-roxa-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/091-chimpanze/</loc>
@@ -2028,13 +2028,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/091-chimpanze/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/091-chimpanze/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/091-chimpanze/"
+                hreflang="en-US"
+                href="http://example.org/artworks/091-chimpanze/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/092-vaca/</loc>
@@ -2045,13 +2045,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/092-vaca/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/092-vaca/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/092-vaca/"
+                hreflang="en-US"
+                href="http://example.org/artworks/092-vaca/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/093-cao-preto-e-branco/</loc>
@@ -2062,13 +2062,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/093-cao-preto-e-branco/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/093-cao-preto-e-branco/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/093-cao-preto-e-branco/"
+                hreflang="en-US"
+                href="http://example.org/artworks/093-cao-preto-e-branco/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/094-burro/</loc>
@@ -2079,13 +2079,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/094-burro/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/094-burro/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/094-burro/"
+                hreflang="en-US"
+                href="http://example.org/artworks/094-burro/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/095-galinha/</loc>
@@ -2096,13 +2096,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/095-galinha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/095-galinha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/095-galinha/"
+                hreflang="en-US"
+                href="http://example.org/artworks/095-galinha/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/096-cao-laranja/</loc>
@@ -2113,13 +2113,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/096-cao-laranja/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/096-cao-laranja/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/096-cao-laranja/"
+                hreflang="en-US"
+                href="http://example.org/artworks/096-cao-laranja/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/097-porco/</loc>
@@ -2130,13 +2130,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/097-porco/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/097-porco/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/097-porco/"
+                hreflang="en-US"
+                href="http://example.org/artworks/097-porco/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/098-uvas/</loc>
@@ -2147,13 +2147,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/098-uvas/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/098-uvas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/098-uvas/"
+                hreflang="en-US"
+                href="http://example.org/artworks/098-uvas/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/100-pedra-borboleta-azul/</loc>
@@ -2164,13 +2164,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/100-pedra-borboleta-azul/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/100-pedra-borboleta-azul/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/100-pedra-borboleta-azul/"
+                hreflang="en-US"
+                href="http://example.org/artworks/100-pedra-borboleta-azul/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/101-coelho/</loc>
@@ -2181,13 +2181,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/101-coelho/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/101-coelho/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/101-coelho/"
+                hreflang="en-US"
+                href="http://example.org/artworks/101-coelho/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/102-coelho-2/</loc>
@@ -2198,13 +2198,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/102-coelho-2/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/102-coelho-2/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/102-coelho-2/"
+                hreflang="en-US"
+                href="http://example.org/artworks/102-coelho-2/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/103-tartaruga-marinha/</loc>
@@ -2215,13 +2215,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/103-tartaruga-marinha/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/103-tartaruga-marinha/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/103-tartaruga-marinha/"
+                hreflang="en-US"
+                href="http://example.org/artworks/103-tartaruga-marinha/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/104-baleia-azul/</loc>
@@ -2232,13 +2232,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/104-baleia-azul/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/104-baleia-azul/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/104-baleia-azul/"
+                hreflang="en-US"
+                href="http://example.org/artworks/104-baleia-azul/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/105-polvo/</loc>
@@ -2249,13 +2249,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/105-polvo/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/105-polvo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/105-polvo/"
+                hreflang="en-US"
+                href="http://example.org/artworks/105-polvo/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/106-lula-comum/</loc>
@@ -2266,13 +2266,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/106-lula-comum/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/106-lula-comum/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/106-lula-comum/"
+                hreflang="en-US"
+                href="http://example.org/artworks/106-lula-comum/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/107-tubarao-branco/</loc>
@@ -2283,13 +2283,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/107-tubarao-branco/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/107-tubarao-branco/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/107-tubarao-branco/"
+                hreflang="en-US"
+                href="http://example.org/artworks/107-tubarao-branco/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/108-atum-azul/</loc>
@@ -2300,13 +2300,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/108-atum-azul/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/108-atum-azul/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/108-atum-azul/"
+                hreflang="en-US"
+                href="http://example.org/artworks/108-atum-azul/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/109-medusa/</loc>
@@ -2317,13 +2317,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/109-medusa/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/109-medusa/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/109-medusa/"
+                hreflang="en-US"
+                href="http://example.org/artworks/109-medusa/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/110-pinguim-imperador/</loc>
@@ -2334,13 +2334,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/110-pinguim-imperador/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/110-pinguim-imperador/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/110-pinguim-imperador/"
+                hreflang="en-US"
+                href="http://example.org/artworks/110-pinguim-imperador/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/111-lupita/</loc>
@@ -2351,13 +2351,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/111-lupita/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/111-lupita/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/111-lupita/"
+                hreflang="en-US"
+                href="http://example.org/artworks/111-lupita/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/112-kinder/</loc>
@@ -2368,13 +2368,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/112-kinder/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/112-kinder/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/112-kinder/"
+                hreflang="en-US"
+                href="http://example.org/artworks/112-kinder/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/113-ziege/</loc>
@@ -2385,13 +2385,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/113-ziege/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/113-ziege/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/113-ziege/"
+                hreflang="en-US"
+                href="http://example.org/artworks/113-ziege/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/114-borboleta-azul/</loc>
@@ -2402,13 +2402,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en-US"
-                href="http://example.org/artworks/114-borboleta-azul/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/artworks/114-borboleta-azul/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/artworks/114-borboleta-azul/"
+                hreflang="en-US"
+                href="http://example.org/artworks/114-borboleta-azul/"
                 />
   </url><url>
     <loc>http://example.org/pt/artworks/</loc>
@@ -2448,13 +2448,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="de-DE"
-                href="http://example.org/de/about/"
+                hreflang="pt-PT"
+                href="http://example.org/pt/about/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-PT"
-                href="http://example.org/pt/about/"
+                hreflang="de-DE"
+                href="http://example.org/de/about/"
                 />
   </url>
 </urlset>
